@@ -59,4 +59,4 @@ The input is JATS XML, the format PubMed Central uses. The tool reads paragraphs
 
 ## Licence
 
-[MIT](LICENSE). Much of the code was written by AI coding agents (Claude Code and Codex) under my direction.
+[MIT](LICENSE).
