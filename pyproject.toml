@@ -1,0 +1,23 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "paper-number-check"
+version = "0.1.0"
+description = "Finds numbers in a scientific paper that contradict each other: p-values, solar cell efficiency, drug loading, Bragg, Scherrer, coulombic efficiency"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [{name = "Dmitry Shmyrov"}]
+dependencies = ["scipy>=1.10"]
+
+[project.scripts]
+paper-number-check = "paper_number_check.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

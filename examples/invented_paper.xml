@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- An invented article. Every number is made up to show what the checks react to. -->
+<article>
+  <front><article-meta><title-group><article-title>Invented paper with planted contradictions</article-title></title-group></article-meta></front>
+  <body>
+    <p>The groups differed, t(28) = 1.20, p = 0.03. The control comparison was not significant, t(28) = 0.50, p = 0.62.</p>
+    <p>The particles showed an encapsulation efficiency of 40% and a drug loading of 55%.</p>
+    <table-wrap><label>Table 1</label><caption><p>Solar cells under one sun.</p></caption><table>
+      <tr><th>Cell</th><th>Voc (V)</th><th>Jsc (mA/cm2)</th><th>FF</th><th>PCE (%)</th></tr>
+      <tr><td>A</td><td>1.00</td><td>20.00</td><td>0.750</td><td>15.00</td></tr>
+      <tr><td>B</td><td>1.05</td><td>21.00</td><td>0.760</td><td>19.90</td></tr>
+    </table></table-wrap>
+    <table-wrap><label>Table 2</label><caption><p>Diffraction peaks.</p></caption><table>
+      <tr><th>Peak</th><th>2θ (deg)</th><th>d-spacing (Å)</th></tr>
+      <tr><td>111</td><td>38.18</td><td>2.355</td></tr>
+      <tr><td>200</td><td>44.39</td><td>2.039</td></tr>
+      <tr><td>220</td><td>64.58</td><td>1.742</td></tr>
+      <tr><td>311</td><td>77.55</td><td>1.230</td></tr>
+    </table></table-wrap>
+  </body>
+</article>
